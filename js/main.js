@@ -5,7 +5,7 @@ const NAV = (b) => `
   <div class="nav-inner">
     <a href="${b}index.html" class="nav-logo"><span class="at">@</span>content chameleon</a>
     <div class="nav-links" id="navLinks">
-      <a href="${b}systems/index.html">Systems</a>
+      <a href="${b}systems/index.html">LinkedIn</a>
       <a href="${b}conferences/index.html">Conferences</a>
       <a href="${b}case-studies/index.html">Case studies</a>
       <a href="${b}pricing.html">Pricing</a>
@@ -29,7 +29,7 @@ const FOOTER = (b) => `
       <div>
         <div class="footer-col-heading">Site</div>
         <div class="footer-col-links">
-          <a href="${b}systems/index.html">Systems</a>
+          <a href="${b}systems/index.html">LinkedIn</a>
           <a href="${b}conferences/index.html">Conferences</a>
           <a href="${b}case-studies/index.html">Case studies</a>
           <a href="${b}pricing.html">Pricing</a>

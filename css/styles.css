@@ -558,6 +558,7 @@ em { font-style: italic; color: var(--text-secondary); }
   margin-top: 48px;
   background-color: var(--border);
 }
+.systems-grid--two { grid-template-columns: repeat(2, 1fr); }
 .system-card {
   background-color: var(--surface);
   padding: 40px 32px;
@@ -1496,6 +1497,7 @@ details[open] .faq-icon { transform: rotate(45deg); }
   .stat-block { grid-template-columns: 1fr; gap: 1px; }
   .team-grid { grid-template-columns: 1fr 1fr; }
   .contact-body { grid-template-columns: 1fr; gap: 48px; }
+  .sprint-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
 }
 
 @media (max-width: 640px) {
